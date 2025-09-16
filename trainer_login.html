@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Trainer Login</title>
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+    <h1>Welcome Trainer!!</h1>
+  <div class="login-card">
+    <h2>Login</h2>
+    <p>Login to your Account</p>
+    <form action="trainer_login.jsp" method="post">
+      <input type="text" placeholder="Enter Your e-mail" name="email" required>
+      <input type="password" placeholder="Password" name="password" required>
+      <button type="submit">Login</button>
+    </form>
+    <div style="text-align: center; margin-top: 10px;">
+  <button onclick="window.location.href='trainer_signup.html'" type="button"
+    style="background-color: #0056d2; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer;">
+    New Trainer?
+  </button>
+</div>
+  </div>
+</body>
+</html>
+<!-- login page for trainer that will redirect to trainer_login.jsp -->

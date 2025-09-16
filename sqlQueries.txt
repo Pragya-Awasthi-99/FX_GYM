@@ -1,0 +1,89 @@
+-- Table: user_registration
+// Used for user registration form on the homepage
+CREATE TABLE user_registration (
+    user_id INT AUTO_INCREMENT PRIMARY KEY,
+    full_name VARCHAR(50) NOT NULL,
+    email VARCHAR(50) UNIQUE NOT NULL,
+    phone VARCHAR(10),
+    password VARCHAR(255) NOT NULL,
+    gender ENUM('Male', 'Female', 'Other'),
+    dob DATE,
+    registration_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- Table: user_query
+// Used for query form at the bottom of the website homepage
+CREATE TABLE user_query (
+    message_id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(50) NOT NULL,
+    email VARCHAR(50) NOT NULL,
+    message TEXT NOT NULL,
+    sent_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- Table: user_detail
+// Used for storing full user profile information (e.g., View Profile button)
+CREATE TABLE user_detail (
+    user_id INT AUTO_INCREMENT PRIMARY KEY,
+    full_name VARCHAR(50) NOT NULL,
+    email VARCHAR(50) UNIQUE NOT NULL,
+    phone VARCHAR(10),
+    password VARCHAR(255) NOT NULL,
+    gender ENUM('Male', 'Female', 'Other'),
+    dob DATE,
+    registration_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    goal VARCHAR(100),
+    trainer VARCHAR(50),
+    experience VARCHAR(100),
+    shift VARCHAR(50)
+);
+
+-- Table: attendance
+-- Tracks attendance records for users
+CREATE TABLE attendance (
+    email VARCHAR(100) NOT NULL,
+    attendance_date DATE NOT NULL,
+    status BOOLEAN NOT NULL DEFAULT TRUE,
+    PRIMARY KEY (email, attendance_date),
+    FOREIGN KEY (email) REFERENCES user_detail(email)
+        ON DELETE CASCADE
+        ON UPDATE CASCADE
+);
+
+-- Table: trainer_detail
+// Stores trainer details from signup form
+CREATE TABLE trainer_detail (
+    trainer_id INT AUTO_INCREMENT PRIMARY KEY,
+    full_name VARCHAR(50) NOT NULL,
+    email VARCHAR(50) UNIQUE NOT NULL,
+    password VARCHAR(255) NOT NULL,
+    phone VARCHAR(10),
+    specialIty VARCHAR(100),
+    shift VARCHAR(50),
+    experience INT
+);
+
+-- Table: sessions
+// Manages session records on trainer dashboard
+CREATE TABLE sessions (
+    session_id INT AUTO_INCREMENT PRIMARY KEY,
+    trainer_id INT NOT NULL,
+    client_name VARCHAR(100) NOT NULL,
+    session_time DATETIME NOT NULL,
+    FOREIGN KEY (trainer_id) REFERENCES trainer_detail(trainer_id)
+);
+
+// Alter user_detail to link with trainer_detail via trainer_id (dropdown menu selection)
+ALTER TABLE user_detail
+ADD COLUMN trainer_id INT,
+ADD CONSTRAINT fk_trainer
+    FOREIGN KEY (trainer_id) REFERENCES trainer_detail(trainer_id);
+
+-- Table: admin_detail
+// Stores admin details from signup form
+CREATE TABLE admin_detail (
+    admin_id INT AUTO_INCREMENT PRIMARY KEY,
+    full_name VARCHAR(100),
+    email VARCHAR(100) UNIQUE,
+    password VARCHAR(255)
+);

@@ -1,0 +1,11 @@
+# Ignore build and IDE files
+*.class
+*.log
+*.war
+.idea/
+*.iml
+*.classpath
+*.project
+.settings/
+target/
+out/

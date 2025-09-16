@@ -1,0 +1,173 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: url('../images/bg1blurred.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+}
+
+h2 {
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    margin: 30px 0 10px;
+    color: #fefefe;
+    /* text-shadow: 1px 1px 2px #000; */
+}
+
+table {
+    width: 90%;
+    margin: 20px auto;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(6px);
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+th, td {
+    padding: 12px 20px;
+    text-align: left;
+    color: #fff;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+th {
+    background-color: rgba(47, 53, 66, 0.8);
+    font-weight: bold;
+}
+
+tr:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.add-user-form {
+    background: rgba(255, 255, 255, 0.9);
+    width: 90%;
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    color: #333;
+}
+
+.add-user-form h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2f3542;
+}
+
+.add-user-form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.add-user-form button {
+    width: 100%;
+    background-color: #2f3542;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.add-user-form button:hover {
+    background-color: #1e272e;
+}
+/* trainer page */
+
+/* Fix for Edit and Delete links */
+.edit-btn, .delete-btn {
+    padding: 6px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 5px;
+    font-size: 14px;
+}
+
+.edit-btn {
+    color: #27ae60;
+}
+
+.delete-btn {
+    color: #e74c3c;
+}
+
+.edit-btn:hover, .delete-btn:hover {
+    text-decoration: underline;
+}
+
+/* Optional: align buttons in the table */
+td:last-child {
+    display: flex;
+    gap: 10px;
+}
+/* Trainer form container styling */
+.add-trainer-form {
+    background: rgba(255, 255, 255, 0.9);
+    width: 90%;
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    color: #333;
+}
+
+/* Title heading */
+.add-trainer-form h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2f3542;
+}
+
+/* Label styling */
+.add-trainer-form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #292727;
+}
+
+/* Input and select styling */
+.add-trainer-form input,
+.add-trainer-form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+/* Placeholder styling for better visibility */
+.add-trainer-form input::placeholder {
+    color: #292727;
+}
+
+/* Submit button styling */
+.add-trainer-form button {
+    width: 100%;
+    background-color: #2f3542;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.add-trainer-form button:hover {
+    background-color: #1e272e;
+}

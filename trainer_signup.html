@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Trainer Sign-Up</title>
+  <link rel="stylesheet" href="css/login.css">
+  <style>
+  select[name="specialty"] {
+    width: 95%;
+    padding: 12px;
+    margin: 10px auto;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: 'Segoe UI', sans-serif;
+    color: #333;
+    background-color: white;
+    line-height: 1.5;
+    box-sizing: border-box;
+    display: block;
+  }
+</style>
+
+</head>
+<body>
+    <h1>Welcome Trainer!!</h1>
+
+    <div class="login-card">
+    <h2>Register as Trainer</h2>
+    <form action="trainer_register.jsp" method="post">
+
+      <input type="text" name="full_name" placeholder="Full Name" required />
+      <input type="email" name="email" placeholder="Email" required />
+      <input type="password" name="password" placeholder="Password" required />
+      <input type="text" name="phone" placeholder="Phone Number" required />
+      <input type="number" name="experience" placeholder="Years of Experience" min="0" required />
+      <input type="text" name="shift" placeholder="Shift (e.g. Morning, Evening)" required />
+
+      <select name="specialty" required>
+        <option value="" disabled selected>Select Specialty</option>
+        <option value="strength">Strength Coach</option>
+        <option value="cardio">Cardio Specialist</option>
+        <option value="yoga">Yoga Instructor</option>
+        <option value="zumba">Zumba Coach</option>
+        <option value="weightloss">Personal Trainer</option>
+      </select>
+      <button type="submit">Register</button>
+    </form>
+  </div>
+</body>
+</html>
+<!-- SIGNUP PAGE FOR TRAINERS -->

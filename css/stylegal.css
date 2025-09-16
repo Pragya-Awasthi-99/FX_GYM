@@ -1,0 +1,67 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background-image: url('../images/bg1blurred.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.gallery-header {
+    text-align: center;
+    background-color: #111;
+    color: white;
+    padding: 50px 20px;
+}
+
+.gallery-header h2 {
+    font-size: 2.5rem;
+    font-family: 'Cormorant Garamond', serif;
+    margin-bottom: 10px;
+}
+
+.gallery-header p {
+    font-size: 1rem;
+    color: #ccc;
+}
+
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+.gallery-grid img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.back-btn {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.back-btn a {
+    text-decoration: none;
+    background: #000000;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+}
+
+.back-btn a:hover {
+    background: #444;
+}
